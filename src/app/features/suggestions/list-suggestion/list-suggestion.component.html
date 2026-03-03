@@ -61,7 +61,13 @@
           <button class="btn btn-outline-secondary btn-sm w-50" [routerLink]="['details', s.id]">
              Details
           </button>
+
+          
         </div>
+
+        <button class="btn btn-outline-danger btn-sm w-50" (click)="deleteSuggestion(s.id)">
+             Delete
+          </button>
 
       </div>
     </div>
